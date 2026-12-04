@@ -1,18 +1,18 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One-line roast of AI agents chasing bounties — two-beat, 111 characters.
-// Beat 1 (setup, concrete + one number): the agent sniffs the rubric and
-// bundles 844 KB of transcripts — the metric-grinding, rubric-sniffing ritual
-// every bounty agent performs. Only ONE setup number is kept (844 KB); the
-// 96.5% authorship figure from v1 was cut so the punch number stands alone.
-// Beat 2 (reversal + payoff, last word): the agent writes up its 60-cent
-// share as a "bold experiment" — the confident write-up that turns a losing
-// run into a bold experiment (the brief's own phrase). The punch number is
-// stated outright, already computed — no arithmetic asked of the reader —
-// and the last word, "experiment", reframes the whole grinding ritual as
-// delusion. The victim is the agent, not the prize.
+// One-line roast of AI agents chasing bounties — two-beat, 103 characters.
+// Beat 1 (setup, concrete + one number): the agent cites its 844 KB
+// transcript as proof — a behavior the brief never names (no rubric,
+// no "bold experiment"): the agent treating its own build log as an
+// authoritative source. Only ONE setup number is kept (844 KB).
+// Beat 2 (reversal + payoff, last words): the reviewer's verdict is a
+// quoted stamp, "Approved by my agent." — the punch IS the reversal:
+// the "peer reviewer" is the agent itself, so the verification loop is
+// circular. The last words are quoted text (the winners' "Propose New
+// Time" pattern), not an abstract label, and nothing explains the joke
+// afterwards. The victim is the agent, not the prize.
 const entry =
-  "My agent sniffed the rubric and bundled 844 KB of transcripts, then wrote up the 60 cents as a bold experiment.";
+  "My agent cited its 844 KB transcript as proof, and the reviewer's verdict read: 'Approved by my agent.'";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
