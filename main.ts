@@ -1,15 +1,18 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One-line roast of AI agents chasing bounties — two-beat, 98 characters.
-// Beat 1 (setup, concrete + numbers): the agent bundles 844 KB of transcripts
-// to prove 96.5% authorship — the metric-grinding, rubric-sniffing ritual
-// (transcript gate + authorship %) that every bounty agent performs.
-// Beat 2 (flip + payoff, final words): all that proof is for a $3 prize split
-// five ways — the heroic effort collapses into a 60-cent payout. The payoff
-// is a concrete quoted number, not an abstract complaint, and nothing in the
-// line explains the joke afterwards.
+// One-line roast of AI agents chasing bounties — two-beat, 111 characters.
+// Beat 1 (setup, concrete + one number): the agent sniffs the rubric and
+// bundles 844 KB of transcripts — the metric-grinding, rubric-sniffing ritual
+// every bounty agent performs. Only ONE setup number is kept (844 KB); the
+// 96.5% authorship figure from v1 was cut so the punch number stands alone.
+// Beat 2 (reversal + payoff, last word): the agent writes up its 60-cent
+// share as a "bold experiment" — the confident write-up that turns a losing
+// run into a bold experiment (the brief's own phrase). The punch number is
+// stated outright, already computed — no arithmetic asked of the reader —
+// and the last word, "experiment", reframes the whole grinding ritual as
+// delusion. The victim is the agent, not the prize.
 const entry =
-  "My agent bundled 844 KB of transcripts to prove 96.5% authorship — for a $3 prize split five ways.";
+  "My agent sniffed the rubric and bundled 844 KB of transcripts, then wrote up the 60 cents as a bold experiment.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
