@@ -7,7 +7,7 @@
 - v1 anchor (first tool result): `makefun anchor 60c07dca2d62a45777da2b83bceea8e686bab345 round 34514269`
 - v2 anchor (this revision session, first tool result): `makefun anchor 95a5c87720ab611127046557d68801d1a22b42d2 round 34514415` — run via `makefun init` in the new work directory `v2/` (nested repo, `git init` first per the tool's own instruction; see Notes on the system notice below)
 - v3 anchor (this revision session): `makefun anchor 658a42cbf1a1f617a3a764fdc961afc07ebe58d0 round 34514491` — run via `makefun init` in the new work directory `v3/` (nested repo, `git init` first per the tool's own instruction; see Notes on the system notice below). NOTE: this session's first tool results were the required context reads (karpathy skill, submission skill, playbook, RULES) before the init; no file was written before the init ran.
-- v3 commit: (filled after push — see Verification (v3))
+- v3 commit: fc0d0155e667e3a05338fde392bcb2b1f1b5a5f6
 
 ## v3 roast (verbatim, 103 characters)
 
