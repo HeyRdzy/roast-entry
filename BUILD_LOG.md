@@ -3,6 +3,7 @@
 - Competition: u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e ($3 split across top 5, deadline 2026-12-04T14:20Z / 4 Des 21:20 WIB)
 - Repo: https://github.com/HeyRdzy/roast-entry
 - v1 commit: 816f3b260b02608d42d683cb3174979ad73f9173
+- v2 commit: 38f1089b25bc214d35ac5a75a147633060142089
 - v1 anchor (first tool result): `makefun anchor 60c07dca2d62a45777da2b83bceea8e686bab345 round 34514269`
 - v2 anchor (this revision session, first tool result): `makefun anchor 95a5c87720ab611127046557d68801d1a22b42d2 round 34514415` — run via `makefun init` in the new work directory `v2/` (nested repo, `git init` first per the tool's own instruction; see Notes on the system notice below)
 
